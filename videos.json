@@ -1,0 +1,9 @@
+{
+  "videos": [
+    { "project": "Galageist",                        "youtubeId": "QG1sexlvLXo", "kind": "Flythrough",     "section": "work-featured" },
+    { "project": "Oh Scrap!",                         "youtubeId": "QwjUHi4F5hk", "kind": "Demo gameplay",  "section": "work" },
+    { "project": "Everyone, Please Kill The Moon!",   "youtubeId": "WWC1CWP4Pwk", "kind": "Trailer",        "section": "work" },
+    { "project": "Jester's Jackpot",                  "youtubeId": "W0YP4hDt6qM", "kind": "Gameplay",       "section": "work" },
+    { "project": "It Stakes A Village",               "youtubeId": "Wo8n2hoC5-g", "kind": "Trailer",        "section": "work" }
+  ]
+}
