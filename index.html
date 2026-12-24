@@ -105,14 +105,15 @@
   /* ===== INTRO (merged hero + about) ===== */
   .intro{ padding-top:clamp(100px,14vh,156px); padding-bottom:clamp(30px,5vh,60px); }
   .intro-panel{ padding:clamp(28px,4vw,48px); }
-  .intro-grid{ display:grid; grid-template-columns:1fr 1.22fr; gap:clamp(28px,4.5vw,50px); align-items:center; position:relative; z-index:1; }
+  .intro-head{ position:relative; z-index:1; }
+  .intro-grid{ display:grid; grid-template-columns:1fr 1.22fr; gap:clamp(28px,4.5vw,50px); align-items:start; position:relative; z-index:1; }
   .intro-main{ min-width:0; }
   .intro .eyebrow{ margin-bottom:20px; }
   .intro h1{ margin-bottom:16px; }
   .intro .lede{ font-family:var(--display); font-weight:600; font-size:clamp(1.1rem,1.8vw,1.35rem); line-height:1.35; color:var(--ink); margin-bottom:12px; }
   .intro .bio{ font-size:clamp(1rem,1.3vw,1.1rem); color:var(--ink-soft); max-width:54ch; }
   .intro-cta{ margin-top:26px; display:flex; gap:12px; flex-wrap:wrap; }
-  .intro-side{ min-width:0; display:grid; grid-template-columns:auto 1fr; gap:clamp(20px,2.4vw,30px); align-items:center; }
+  .intro-side{ min-width:0; display:grid; grid-template-columns:auto 1fr; gap:clamp(20px,2.4vw,30px); align-items:start; }
   .intro .portrait{ width:clamp(200px,19vw,264px); aspect-ratio:4/5; border-radius:16px; overflow:hidden;
     background:rgba(255,255,255,.4); border:1px solid var(--glass-line);
     box-shadow:0 12px 28px -10px var(--glass-shadow), inset 0 1px 0 rgba(255,255,255,.7); }
@@ -221,10 +222,12 @@
   <!-- INTRO (Jack Leffew + About, merged) -->
   <section class="intro shell" id="top">
     <div class="intro-panel glass">
+      <div class="intro-head">
+        <span class="eyebrow"><span class="dot"></span> Narrative Design · Level &amp; Systems Design</span>
+        <h1>Jack Leffew</h1>
+      </div>
       <div class="intro-grid">
         <div class="intro-main">
-          <span class="eyebrow"><span class="dot"></span> Narrative Design · Level &amp; Systems Design</span>
-          <h1>Jack Leffew</h1>
           <p class="lede">Game designer and dramatic writer at SCAD, working across level, systems, and narrative design.</p>
           <div class="bio"><p>Games are a storytelling medium with possibilities others can't match: levels, systems, and narrative all enhancing each other. I'm passionate about weaving those elements together into experiences you can't get anywhere else. My strongest work has come from collaboration — my capstone, a 10-week studio game, and a game jam — each drawing on my narrative and design skills. I've also written scripts, extending my storytelling into deeper game narrative.</p></div>
           <div class="intro-cta">
